@@ -1,0 +1,35 @@
+# Visual Studio
+.vs/
+
+# Compiled
+bin/
+obj/
+[Bb]uild/
+[Bb]uilds/
+
+# User files and local config
+*.user
+*.suo
+*.cache
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+Thumbs.db
+
+# Generated files
+*.dll
+*.exe
+*.pdb
+
+# Package dependencies (restorable with NuGet)
+packages/
+*.nuget.props
+*.nuget.targets
+
+# pub config
+*.pubxml
+*.Publish.xml
